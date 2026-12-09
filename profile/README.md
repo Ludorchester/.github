@@ -2,7 +2,7 @@
   <img src="./ludorchester-emblem.jpg" width="100%" alt="Ludorchester — 金色の螺旋と星をあしらったタイトル" />
 </p>
 
-<h1 align="center">遊び心を、誇れる一作に。</h1>
+<h1 align="center">遊び心を、誇れる一作に</h1>
 
 <p align="center">
   <picture>
@@ -12,8 +12,8 @@
 </p>
 
 <p align="center">
-  一人の「やってみたい」を、みんなで遊べる一本へ。<br />
-  Ludorchester は、ゲームをつくりながらチーム開発を学ぶ場所です。
+  一人の「やってみたい」を、みんなで遊べる一本へ<br />
+  **Ludorchester は、ゲームをつくりながらチーム開発を学ぶ場所です**
 </p>
 
 ## ✦ 制作の指針
