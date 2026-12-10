@@ -1,0 +1,50 @@
+name: バグ報告
+description: 意図したとおりに動かない箇所を報告します。
+body:
+  - type: markdown
+    attributes:
+      value: |
+        タイトルには、どこで何が起きたかを書いてください。
+
+        例「設定画面を閉じたあと、操作ができなくなる」
+  - type: textarea
+    id: steps
+    attributes:
+      label: 再現手順
+      description: 同じ問題を確認できるように、最初に開く画面や操作の順番を書いてください。
+      placeholder: |
+        1. タイトル画面で「開始」を押します。
+        2. 設定画面を開きます。
+        3. 設定画面を閉じます。
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 実際に起きたこと
+      description: 画面の状態やエラーメッセージなど、確認できたことを書いてください。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期待した動作
+      description: どう動いてほしかったかを書いてください。
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: 試した環境
+      description: 分かる範囲で、OS、アプリや Unity のバージョン、毎回起きるかどうかを書いてください。
+      placeholder: |
+        Windows 11 で配布版 v1.0.0 を使いました。
+        設定画面を閉じるたびに起きます。
+  - type: textarea
+    id: evidence
+    attributes:
+      label: スクリーンショット・動画・ログ
+      description: |
+        参考になるものがあれば添えてください。
+
+        公開できる情報だけを載せてください。
