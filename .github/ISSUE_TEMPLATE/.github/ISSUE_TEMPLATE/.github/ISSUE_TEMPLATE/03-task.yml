@@ -1,0 +1,40 @@
+name: 作業タスク
+description: 作業する内容と、どこまで進めれば完了かを整理します。
+body:
+  - type: markdown
+    attributes:
+      value: |
+        タイトルには、対象と作業が分かる名前を付けてください。
+
+        例「新しいリポジトリのデフォルトブランチに保護ルールを設定する」
+  - type: textarea
+    id: purpose
+    attributes:
+      label: 目的
+      description: 何のために作業するのかを書いてください。
+      placeholder: デフォルトブランチの誤削除を防ぎます。
+    validations:
+      required: true
+  - type: textarea
+    id: work
+    attributes:
+      label: 作業内容
+      description: 対象のリポジトリやファイルを書き、必要なら作業をチェックリストに分けてください。
+      placeholder: |
+        - [ ] 対象リポジトリのデフォルトブランチを確認します。
+        - [ ] 保護ルールを設定します。
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: 完了条件
+      description: 何を確認できたら完了かを書いてください。
+      placeholder: 対象のブランチに、削除と強制 push を防ぐルールが有効になっていることを確認できました。
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: 関連リンク・補足
+      description: 先に終える作業や、参照する手順書があれば書いてください。
