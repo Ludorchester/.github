@@ -1,0 +1,33 @@
+name: 改善提案
+description: 新しい機能や、既存の機能や記事の改善を提案します。
+body:
+  - type: markdown
+    attributes:
+      value: |
+        タイトルには、どこをどう改善したいかを書いてください。
+
+        例「初回起動時に操作方法を表示したい」
+  - type: textarea
+    id: problem
+    attributes:
+      label: 今困っていること
+      description: 誰が、どんな場面で困るのかを書いてください。
+      placeholder: 初めて遊ぶ人は、ゲームを開始しても移動キーが分かりません。
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: やりたいこと
+      description: |
+        どうなると使いやすいかを書いてください。
+
+        実装方法が分かれば添えてください。
+      placeholder: 初回のプレイ開始時に、移動キーを画面に表示してほしいです。
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: 関連リンク・参考画像
+      description: 関連する Issue、Wiki のページ、画面の例があれば添えてください。
