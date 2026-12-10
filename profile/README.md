@@ -2,8 +2,6 @@
   <img src="./ludorchester-emblem.jpg" width="100%" alt="Ludorchester — 金色の螺旋と星をあしらったタイトル" />
 </p>
 
-<h1 align="center">遊び心を、誇れる一作に</h1>
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Fira%20Code&amp;weight=600&amp;size=22&amp;duration=3200&amp;pause=1100&amp;color=E3BF76&amp;center=true&amp;vCenter=true&amp;width=400&amp;height=42&amp;lines=IMAGINE%20TOGETHER%3BMAKE%20IT%20PLAYABLE%3BFINISH%20WITH%20PRIDE" />
